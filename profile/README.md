@@ -11,3 +11,5 @@
   <a href="https://0xteam.cc/#projects">Projects</a> &nbsp;·&nbsp;
   <a href="https://t.me/zerox_team">Community</a>
 </p>
+
+<p align="center">A group of enthusiasts</p>
